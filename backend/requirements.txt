@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+faster-whisper
+httpx
+pydantic
+python-dotenv
+numpy
+sherpa-onnx

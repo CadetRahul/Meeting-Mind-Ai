@@ -1,0 +1,9 @@
+node_modules/
+dist/
+__pycache__/
+venv/
+.env
+backend/uploads/
+backend/audio/
+backend/data/
+backend/models/
